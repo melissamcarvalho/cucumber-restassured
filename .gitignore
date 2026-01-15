@@ -1,1 +1,4 @@
-target/**
+**/*.class
+*.DS_Store
+*.log
+target/
